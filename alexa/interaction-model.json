@@ -1,0 +1,16 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "pantry assistant",
+      "intents": [
+        {"name": "ListPantryIntent", "samples": ["what's in my pantry", "list my pantry", "what food do I have"]},
+        {"name": "RecommendationsIntent", "samples": ["what should I buy", "what groceries do I need", "what is running low"]},
+        {"name": "AMAZON.HelpIntent", "samples": []},
+        {"name": "AMAZON.CancelIntent", "samples": []},
+        {"name": "AMAZON.StopIntent", "samples": []},
+        {"name": "AMAZON.NavigateHomeIntent", "samples": []}
+      ],
+      "types": []
+    }
+  }
+}
